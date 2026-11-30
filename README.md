@@ -156,3 +156,8 @@ Para abrir y experimentar con los cuadernos en tu computadora local:
 
 ---
 *Desarrollado como recurso de aprendizaje interactivo para fundamentos de Ciencia de Datos y Machine Learning.*
+
+
+---
+
+Fork del Checkpoint 7 de Ciencia de datos (Hybridge). Notebooks revisados: validacion de modelos y underfitting y overfitting.
